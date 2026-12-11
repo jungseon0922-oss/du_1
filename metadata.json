@@ -1,0 +1,6 @@
+{
+  "name": "잔디밭 두더지 농장",
+  "description": "닉네임으로 즐기는 30초 두더지 잡기 단일 index.html 아케이드 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
